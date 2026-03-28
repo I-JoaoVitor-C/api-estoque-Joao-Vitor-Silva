@@ -1,1 +1,18 @@
-"" 
+[
+  {
+    "id": 1774717872576,
+    "nome": "Teclado Mecânico RGB",
+    "preco": 250,
+    "descricao": "Teclado com switches azuis",
+    "quantidade": 15,
+    "categoria": "Periféricos"
+  },
+  {
+    "id": 1774718943139,
+    "nome": "Caderno de bobbiegoods roxo",
+    "preco": 20,
+    "descricao": "Caderno roxo",
+    "quantidade": 7,
+    "categoria": "Papelaria"
+  }
+]

@@ -1,11 +1,13 @@
 const express = require('express');
 const app = express();
+const produtosRoutes = require('./routes/produtos');
+
+app.use(express.json());
+
+// ↓ Usando rotas de um arquivo separado (routes/produtos.js)
+app.use('/produtos', produtosRoutes);
+
 const PORT = 3000;
-
-app.get('/', (req, res) => {
-    res.send('Servidor de API estoque rodando com sucesso!')
-});
-
 app.listen(PORT, () => {
-    console.log(`Servidor rodando em http://localhost:${PORT}`);
-});
+    console.log(`Servidor rodando com sucesso na porta http://localhost:${PORT}/produtos`);
+});   // ↑ Abrindo o servidor diretamente na lista de produtos.
